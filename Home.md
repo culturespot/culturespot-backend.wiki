@@ -1,1 +1,10 @@
-Welcome to the CultureSpot-Backend wiki!
+## 📒 Trouble Shooting List
+
+
+## 📒 Project ERD
+
+
+## 📒 Team Rule
+
+
+## 📒 Code Convention
