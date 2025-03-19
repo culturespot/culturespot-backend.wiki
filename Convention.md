@@ -21,15 +21,15 @@ ci💚 | CI 빌드 시스템 수정
 config🙈 | .gitignore 추가 / 수정
 schema🗃️ | DB 형상관리
 
-> 커밋 메시지 작성 예시 : `[feat✨] 로그인 기능 추가(#1)`
+> 커밋 메시지 작성 예시 : `[feat✨] 로그인 기능 추가(#{지라티켓번호})`
 
 ## 📌Git branch strategy
 
 - `master` : 프로덕션 브랜치
 - `dev` : 로컬 개발 브랜치
-- `feat/#1/user` : 기능 추가 브랜치
-- `refactor/#1/user` : 리팩토링 브랜치
-- `hotfix/#1/user` : 버그 수정 브랜치
+- `feat/#{지라 스토리 티켓번호}/user` : 기능 추가 브랜치
+- `refactor/#{지라 스토리 티켓번호}/user` : 리팩토링 브랜치
+- `hotfix/#{지라 스토리 티켓번호}/user` : 버그 수정 브랜치
 
 ## 📌ISSUE_TEMPLATES와 PULL_REQUEST_TEMPLATES 도입
 
