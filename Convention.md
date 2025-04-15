@@ -27,15 +27,15 @@ schema | DB 형상관리
 
 - `master` : 프로덕션 브랜치
 - `dev` : 로컬 개발 브랜치
-- `feat/#{지라 스토리 티켓번호}/user` : 기능 추가 브랜치
-- `refactor/#{지라 스토리 티켓번호}/user` : 리팩토링 브랜치
-- `hotfix/#{지라 스토리 티켓번호}/user` : 버그 수정 브랜치
+- `feature/{지라 스토리 티켓번호}` : 기능 추가 브랜치
+- `refactor/{지라 스토리 티켓번호}` : 리팩토링 브랜치
+- `hotfix/{지라 스토리 티켓번호}` : 버그 수정 브랜치
 
 ## 📌ISSUE_TEMPLATES와 PULL_REQUEST_TEMPLATES 도입
 
 - 작업 진행 전 ISSUE를 먼저 등록해 팀원 진행 정도를 파악합니다.
 - 정해진 양식에 맞춰 ISSUE와 PR을 작성하고 팀원 간의 코드 리뷰를 진행합니다.
 
-## 📌Convention Reference
+## 📌Convention Reference 
 
 - [Google Convention](https://google.github.io/styleguide/javaguide.html)
