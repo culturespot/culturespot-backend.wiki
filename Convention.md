@@ -2,24 +2,24 @@
 
 커밋 유형 | 의미
 -- | --
-feat✨ | 새로운 기능 추가
-fix🐛 | 버그 수정
-docs📝 | 문서 수정
-style🎨 | 코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우
-refactor♻️ | 코드 리팩토링
-test✅ | 테스트 코드, 리팩토링 테스트 코드 추가
+feat | 새로운 기능 추가
+fix | 버그 수정
+docs | 문서 수정
+style | 코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우
+refactor | 코드 리팩토링
+test | 테스트 코드, 리팩토링 테스트 코드 추가
 chore➕ | 의존성 추가
 chore➖ | 의존성 삭제
-chore⚙️ | 데브옵스 관련 설정, 스프링 설정
-comment💡 | 필요한 주석 추가 및 변경
-rename🚚 | 파일 또는 폴더 명을 수정하거나 옮기는 작업만인 경우
-remove🔥 | 파일을 삭제하는 작업만 수행한 경우
-hotfix🚑 | 급하게 치명적인 버그를 고쳐야 하는 경우
-improve⚡️ | 성능 개선
+chore | 데브옵스 관련 설정, 스프링 설정
+comment | 필요한 주석 추가 및 변경
+rename | 파일 또는 폴더 명을 수정하거나 옮기는 작업만인 경우
+remove | 파일을 삭제하는 작업만 수행한 경우
+hotfix | 급하게 치명적인 버그를 고쳐야 하는 경우
+improve | 성능 개선
 ci👷 | CI 빌드 시스템 추가
 ci💚 | CI 빌드 시스템 수정
-config🙈 | .gitignore 추가 / 수정
-schema🗃️ | DB 형상관리
+config | .gitignore 추가 / 수정
+schema | DB 형상관리
 
 > 커밋 메시지 작성 예시 : `[feat✨] 로그인 기능 추가(#{지라티켓번호})`
 
